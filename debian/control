@@ -1,0 +1,17 @@
+Source: adfc-icons
+Section: x11
+Priority: optional
+Maintainer: Patrick Lübcke <patrickluebcke@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.4.1
+
+Package: adfc-icons
+Architecture: all
+Depends:
+ gtk-update-icon-cache,
+ hicolor-icon-theme,
+ ${misc:Depends},
+Description: Icons depicting the ADFC logo
+ This package contains the logo of the organization
+ Allgemeiner Deutscher Fahrradclub e. V.
+ as desktop icons.

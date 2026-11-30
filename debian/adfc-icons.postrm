@@ -1,0 +1,18 @@
+#!/bin/sh
+
+#DEBHELPER#
+case "$1" in
+remove)
+	test -x /usr/bin/gtk-update-icon-cache && gtk-update-icon-cache -f /usr/share/icons/hicolor
+	;;
+
+purge|upgrade|failed-upgrade|abort-install|abort-upgrade|disappear)
+	;;
+
+*)
+	echo "postrm called with unknown argument \`$1'" >&2
+	exit 1
+	;;
+esac
+
+exit 0
